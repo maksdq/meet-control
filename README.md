@@ -6,7 +6,8 @@
 
 <p align="center">
   Розширення для Chrome (Manifest V3), яке автоматизує та розширює керування зустрічами в <strong>Google Meet</strong>.<br />
-  Інтерфейс автоматично перекладається відповідно до мови браузера (<strong>українська</strong> / <strong>англійська</strong>).
+  Інтерфейс автоматично перекладається відповідно до мови браузера (<strong>українська</strong> / <strong>англійська</strong>).<br />
+  <a href="README.en.md">English version</a>
 </p>
 
 ## Можливості
