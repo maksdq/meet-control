@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Meet Control</title>
+  <link rel="stylesheet" href="popup.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="header">
+    <div class="header-title" data-i18n="headerTitle">Meet Control</div>
+    <div class="header-subtitle" data-i18n="headerSubtitle">Advanced Tools for Google Meet</div>
+  </div>
+  
+  <div class="settings-container">
+    <div class="category">
+      <h3 data-i18n="catBasic">Basic Automations</h3>
+      
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="autoJoinTitle">Auto Join</div>
+          <div class="setting-desc" data-i18n="autoJoinDesc">Join the meeting automatically</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="autoJoin"><span class="slider"></span></label>
+      </div>
+      
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="autoMuteTitle">Auto Mute</div>
+          <div class="setting-desc" data-i18n="autoMuteDesc">Auto mute microphone on join</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="autoMute"><span class="slider"></span></label>
+      </div>
+      
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="autoVideoOffTitle">Auto Video Off</div>
+          <div class="setting-desc" data-i18n="autoVideoOffDesc">Set video to turn off on join</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="autoVideoOff"><span class="slider"></span></label>
+      </div>
+      
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="autoCaptionsTitle">Auto Captions</div>
+          <div class="setting-desc" data-i18n="autoCaptionsDesc">Auto turn on captions</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="autoCaptions"><span class="slider"></span></label>
+      </div>
+    </div>
+
+    <div class="category">
+      <h3 data-i18n="catPro">Pro Features</h3>
+      
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="recordTranscriptTitle">Record Transcript</div>
+          <div class="setting-desc" data-i18n="recordTranscriptDesc">Save meeting transcriptions to file</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="recordTranscript"><span class="slider"></span></label>
+      </div>
+      
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="autoUnmuteTitle">Anti-Mute</div>
+          <div class="setting-desc" data-i18n="autoUnmuteDesc">Auto-unmute if someone mutes you</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="autoUnmute"><span class="slider"></span></label>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="autoRejoinTitle">Auto Rejoin</div>
+          <div class="setting-desc" data-i18n="autoRejoinDesc">Rejoin instantly if removed/kicked</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="autoRejoin"><span class="slider"></span></label>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="autoMinimizeVideoTitle">Auto-Minimize Video</div>
+          <div class="setting-desc" data-i18n="autoMinimizeVideoDesc">Shrinks your self-view card automatically</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="autoMinimizeVideo"><span class="slider"></span></label>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="autoCopyUrlTitle">Auto Copy Meet URL</div>
+          <div class="setting-desc" data-i18n="autoCopyUrlDesc">Copies link to clipboard on join</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="autoCopyUrl"><span class="slider"></span></label>
+      </div>
+      
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="autoPinChatTitle">Auto-pin Chat</div>
+          <div class="setting-desc" data-i18n="autoPinChatDesc">Automatically opens chat view</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="autoPinChat"><span class="slider"></span></label>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="meetingTimerTitle">Meeting Timer</div>
+          <div class="setting-desc" data-i18n="meetingTimerDesc">Displays a floating duration timer</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="meetingTimer"><span class="slider"></span></label>
+      </div>
+    </div>
+
+    <div class="category">
+      <h3 data-i18n="catVisuals">Visuals &amp; UI</h3>
+      
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="transparentBarTitle">Transparent Bar</div>
+          <div class="setting-desc" data-i18n="transparentBarDesc">Make the bottom control bar transparent</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="transparentBar"><span class="slider"></span></label>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="hideMutePopupTitle">Hide Mute Popup</div>
+          <div class="setting-desc" data-i18n="hideMutePopupDesc">Hides "Are you speaking?" warning</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="hideMutePopup"><span class="slider"></span></label>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="mirrorVideosTitle">Mirror Videos</div>
+          <div class="setting-desc" data-i18n="mirrorVideosDesc">Mirrors all incoming videos</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="mirrorVideos"><span class="slider"></span></label>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="hideMeetingNameTitle">Privacy: Hide Meet Code</div>
+          <div class="setting-desc" data-i18n="hideMeetingNameDesc">Blurs meeting code on screen</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="hideMeetingName"><span class="slider"></span></label>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="hideAddOthersTitle">Hide 'Add Others'</div>
+          <div class="setting-desc" data-i18n="hideAddOthersDesc">Hides the invite pop-up on join</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="hideAddOthers"><span class="slider"></span></label>
+      </div>
+    </div>
+    
+    <div class="category">
+      <h3 data-i18n="catAdvanced">Advanced</h3>
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="speakerHighlightTitle">Speaker Highlight</div>
+          <div class="setting-desc" data-i18n="speakerHighlightDesc">Highlights the active speaking participant</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="speakerHighlight"><span class="slider"></span></label>
+      </div>
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="pictureInPictureTitle">Picture-in-Picture</div>
+          <div class="setting-desc" data-i18n="pictureInPictureDesc">Adds a PiP button on active videos</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="pictureInPicture"><span class="slider"></span></label>
+      </div>
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="toggleBottomBarTitle">Auto-Hide Bottom Bar</div>
+          <div class="setting-desc" data-i18n="toggleBottomBarDesc">Fades bottom bar out until hovered</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="toggleBottomBar"><span class="slider"></span></label>
+      </div>
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="autoAdmitTitle">Auto Admit</div>
+          <div class="setting-desc" data-i18n="autoAdmitDesc">Automatically admits waiting guests</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="autoAdmit"><span class="slider"></span></label>
+      </div>
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="autoDenyTitle">Auto Deny</div>
+          <div class="setting-desc" data-i18n="autoDenyDesc">Automatically denies waiting guests</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="autoDeny"><span class="slider"></span></label>
+      </div>
+      <div class="setting-item">
+        <div class="setting-info">
+          <div class="setting-title" data-i18n="takeAttendanceTitle">Take Attendance</div>
+          <div class="setting-desc" data-i18n="takeAttendanceDesc">Logs visible participants with timestamps</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="takeAttendance"><span class="slider"></span></label>
+      </div>
+    </div>
+  </div>
+
+  <div class="actions">
+    <button class="btn btn-outline" id="btnExport" data-i18n="btnExport">Export Settings</button>
+    <button class="btn btn-outline" id="btnImport" data-i18n="btnImport">Import Settings</button>
+    <button class="btn btn-outline" id="btnAttendance" data-i18n="btnAttendance">Download Attendance</button>
+    <button class="btn btn-outline" id="btnMuteAll" data-i18n="btnMuteAll">Mute All (Host)</button>
+    <button class="btn btn-primary" id="btnTranscript" data-i18n="btnTranscript">Download Transcript</button>
+    <input type="file" id="fileImport" style="display: none;" accept=".json">
+  </div>
+
+  <script src="../utils/storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
